@@ -1,0 +1,9 @@
+[    52s]   step 0: E -182017.6527 eV, fmax 7.215
+[   274s]   step 5: E -182020.1762 eV, fmax 0.252
+[   461s]   step 10: E -182020.2083 eV, fmax 0.101
+[   643s]   step 15: E -182020.2139 eV, fmax 0.034
+[   783s] relaxed; out-of-plane range 0.049 A
+[   994s] density SCF done, 896 basis functions, dipole [ 0.     0.075 -0.005] debye
+[   999s] electrons on grid 133.9994 of 134
+[  1000s] potential 2-5 A above the plane: exact SD 0.0858 V, max grid error 0.00081 V
+[  1000s] saved TOAT-Cl-2Br

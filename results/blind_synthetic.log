@@ -1,0 +1,32 @@
+Initializing an OpenCL environment on Apple
+real data, same reduced pipeline: {'R': 48.24, 'T': 56.09, 'B': 43.39} rms {'R': 0.531, 'T': 0.577, 'B': 0.5}
+[  73s]  0 true B -> B ok  margin  12.62 rms 0.426 signal 2.20
+[ 127s]  1 true R -> R ok  margin  13.18 rms 0.682 signal 1.52
+[ 164s]  2 true T -> T ok  margin  26.07 rms 0.617 signal 2.85
+[ 211s]  3 true T -> T ok  margin   5.30 rms 0.932 signal 1.87
+[ 243s]  4 true B -> B ok  margin  18.29 rms 0.355 signal 2.22
+[ 275s]  5 true R -> R ok  margin  14.14 rms 0.403 signal 1.95
+[ 317s]  6 true T -> T ok  margin  11.36 rms 0.328 signal 1.17
+[ 359s]  7 true R -> R ok  margin  16.03 rms 0.355 signal 2.11
+[ 408s]  8 true R -> R ok  margin   9.16 rms 1.405 signal 2.45
+[ 440s]  9 true T -> T ok  margin  29.62 rms 0.462 signal 2.43
+[ 492s] 10 true T -> T ok  margin  23.07 rms 0.330 signal 2.25
+[ 539s] 11 true T -> T ok  margin  14.34 rms 0.363 signal 2.71
+[ 604s] 12 true R -> R ok  margin   9.80 rms 1.010 signal 1.89
+[ 667s] 13 true R -> R ok  margin  10.30 rms 1.095 signal 2.06
+[ 710s] 14 true R -> R ok  margin  22.96 rms 0.308 signal 1.56
+[ 758s] 15 true T -> T ok  margin  20.63 rms 0.326 signal 1.93
+[ 809s] 16 true R -> R ok  margin  26.17 rms 0.402 signal 3.57
+[ 880s] 17 true R -> R ok  margin   7.90 rms 0.603 signal 1.43
+[ 918s] 18 true T -> T ok  margin  12.23 rms 0.541 signal 1.81
+[ 953s] 19 true T -> T ok  margin  18.32 rms 0.359 signal 2.63
+[ 988s] 20 true R -> R ok  margin   7.87 rms 0.486 signal 1.71
+[1021s] 21 true R -> R ok  margin  20.34 rms 0.397 signal 2.29
+[1055s] 22 true B -> B ok  margin  21.89 rms 0.419 signal 1.48
+[1089s] 23 true R -> R ok  margin   9.60 rms 0.382 signal 1.74
+[1134s] 24 true B -> B ok  margin   4.64 rms 1.037 signal 1.91
+[1168s] 25 true T -> T ok  margin  11.19 rms 0.345 signal 1.57
+[1212s] 26 true R -> R ok  margin   9.33 rms 0.690 signal 1.55
+[1244s] 27 true T -> T ok  margin  21.18 rms 0.331 signal 2.34
+[1275s] 28 true B -> B ok  margin  13.99 rms 0.406 signal 1.99
+[1304s] 29 true T -> T ok  margin  24.28 rms 0.445 signal 2.30

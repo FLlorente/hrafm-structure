@@ -1,0 +1,7 @@
+# Large or re-downloadable: see scripts/get_data.sh and the README
+data/
+references/*.pdf
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.claude/
